@@ -1,20 +1,4 @@
-/**
- * GUÍA DE EJERCICIOS JAVASCRIPT - ESTRUCTURAS DE CONTROL Y ACUMULADORES
- * 
- * Este archivo ejecuta todos los ejercicios de la guía aplicando buenas prácticas de JavaScript.
- * 
- * Buenas prácticas implementadas:
- * - Funciones puras cuando es posible
- * - Validación de entrada de datos
- * - Nombres descriptivos para variables y funciones
- * - Comentarios explicativos
- * - Manejo de errores
- * - Código modular y reutilizable
- * - Uso apropiado de const/let
- * - Separación de responsabilidades
- */
 
-// Si estamos en Node.js, importar los módulos
 let ejercicio1, ejercicio2, ejercicio3, ejercicio4, ejercicio5, ejercicio6, ejercicio7;
 
 try {
@@ -149,8 +133,8 @@ async function ejecutarTodosLosEjercicios() {
         
         // Resumen final
         mostrarSeparador('Resumen de ejecución completada');
-        console.log('✅ Todos los ejercicios han sido ejecutados exitosamente');
-        console.log('📋 Resumen de ejercicios:');
+        console.log('Todos los ejercicios han sido ejecutados exitosamente');
+        console.log('Resumen de ejercicios:');
         console.log('   1. ✓ Análisis de notas de alumnos (>=7 vs <7)');
         console.log('   2. ✓ Cálculo de altura promedio de 5 personas');
         console.log('   3. ✓ Análisis salarial de empresa (rangos y total)');
@@ -158,7 +142,7 @@ async function ejecutarTodosLosEjercicios() {
         console.log('   5. ✓ Múltiplos de 10 hasta 1500');
         console.log('   6. ✓ Comparación de listas con valores acumulados');
         console.log('   7. ✓ Clasificación de números en pares e impares');
-        console.log('\n🎯 Conceptos aplicados:');
+        console.log('\nConceptos aplicados:');
         console.log('   • Estructuras de control (if/else, for, while)');
         console.log('   • Acumuladores y contadores');
         console.log('   • Validación de datos');
@@ -168,7 +152,7 @@ async function ejecutarTodosLosEjercicios() {
         console.log('   • Buenas prácticas de JavaScript');
         
     } catch (error) {
-        console.error('❌ Error durante la ejecución:', error.message);
+        console.error(' Error durante la ejecución:', error.message);
     }
 }
 
@@ -194,7 +178,7 @@ function mostrarMenu() {
  * Función principal que inicia el programa
  */
 function main() {
-    console.log('🎓 GUÍA DE EJERCICIOS JAVASCRIPT');
+    console.log('GUÍA DE EJERCICIOS JAVASCRIPT');
     console.log('Concepto de acumulador y estructuras de control');
     console.log('Implementación con buenas prácticas de programación\n');
     
